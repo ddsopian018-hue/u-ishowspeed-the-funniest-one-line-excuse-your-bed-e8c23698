@@ -1,11 +1,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-/* The bed pleads innocent: blanket demands, a pillow treaty, and the
-   warm dent as the peace clause — hostage negotiation, bedding edition. */
+/* The bed as election official: seven alarms cast their votes, six were
+   slept through, and the seventh got glared at — democracy has spoken. */
 const line =
-  "I'm not holding you hostage — the blanket has demands, the pillow signed the treaty, and your warm dent is the only clause keeping the peace.";
+  "You set 7 alarms, slept through 6, and glared at the 7th like it betrayed you — I'm just honoring the majority vote.";
 
+/* v2: changed hinge — alarm-election reversal, punch word last. */
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), line + "\n", "utf8");
